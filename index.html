@@ -15,18 +15,20 @@
 <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">JU</span><span>Josef Uhlíř</span></a><nav><a href="#sluzby">Služby</a><a href="#vozidla">Vozidla</a><a href="#kontakt">Kontakt</a></nav><a class="phone-pill" href="tel:+420605116222">605 116 222</a></header>
 <main>
   <section class="hero" id="top"><div class="hero-overlay"></div><div class="hero-content"><p class="eyebrow"><span></span> Víc než taxi • Světlá nad Sázavou</p><h1>Osobní doprava<br><em>až pro 8 osob</em></h1><p class="hero-copy">Vůz si objednáte předem na konkrétní čas. Ať jedete po okolí, na letiště nebo na firemní akci, cenu znáte předem a během jízdy se nemění.</p><div class="hero-actions"><a class="button button-primary" href="#objednat">Objednat jízdu <span>→</span></a><a class="button button-ghost" href="tel:+420605116222">Zavolat řidiči</a></div><div class="hero-facts"><div><strong>Od roku 2016</strong><span>na cestách</span></div><div><strong>8 osob</strong><span>max. kapacita</span></div><div><strong>Nonstop</strong><span>po předchozí domluvě</span></div></div></div></section>
-  <section class="booking-wrap" id="objednat"><div class="booking-intro"><p class="eyebrow"><span></span> RYCHLÁ REZERVACE</p><h2>Objednejte si jízdu</h2><p>Vyberte si termín a trasu. Po ověření dostupnosti vozu vám v potvrzení objednávky pošleme pevnou cenu i platební údaje.</p><div class="rates"><h3>Orientační ceník</h3><div>1–4 osoby (osobní vůz) <b>30 Kč/km</b></div><div>5–8 osob (minibus) <b>36 Kč/km</b></div><div>Nástup a čekání <b>Zdarma</b></div><div>Pes <b>99 Kč</b></div><div>Kufr <b>50 Kč/ks</b></div><p>Odhad vychází z počtu cestujících. Konkrétní vozidlo určuje provozovatel podle dostupnosti a počtu osob.</p><p>Platíte jen za trasu, kterou jedete. Návrat vozu je už v ceně.</p></div><p><strong>Platba pouze převodem</strong><br>Zaplatíte bankovním převodem na základě faktury nebo zálohové faktury. Pro snadnou platbu najdete na dokladu QR kód. Hotovost ani platební karty nepřijímáme.</p><p><strong>Zrušení jízdy</strong><br>Pokud jízdu zrušíte alespoň 1 hodinu před plánovaným odjezdem, vrátíme vám celou zaplacenou částku na účet. Při pozdějším zrušení nebo pokud se k odjezdu nedostavíte, činí storno poplatek 100 % ceny jízdy.</p><p><strong>Pro firmy</strong><br>Všechny jízdy fakturujeme souhrnně jednou měsíčně.</p><a href="tel:+420605116222">Máte dotaz? Zavolejte 605 116 222</a></div><form class="booking-form" id="booking-form" action="https://script.google.com/macros/s/AKfycbzUWfnyB1ht3PHtqVprDm0rKLyb9gxC1aIFQ_QV2k3lMncoGftc_Ls0Wtq_aphd2PKXOg/exec" method="POST"><input class="honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off"><label>Jméno a příjmení<input name="Jméno" required autocomplete="name" placeholder="Jan Novák"></label><label>Telefon<input name="Telefon" required type="tel" autocomplete="tel" placeholder="+420 777 000 000"></label><label>E-mail<input name="email" required type="email" autocomplete="email" placeholder="jan@email.cz"></label><div class="wide hint">Pro výpočet ceny vyberte obě místa z nabídky. Našeptávání využívá Photon (text adresy) a výpočet trasy OSRM (souřadnice). Bez výběru cenu upřesníme individuálně.</div><div class="wide address"><label>Odkud<input name="Odkud" required placeholder="Místo vyzvednutí"></label><div class="suggest" id="list0"></div></div><div class="wide address"><label>Kam<input name="Kam" required placeholder="Cílové místo"></label><div class="suggest" id="list1"></div></div><label>Datum<input name="Datum" required type="date"></label><label>Čas<input name="Čas" required type="time"></label><label>Počet osob<select name="Počet osob"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>Počet psů · 99 Kč za psa<select id="dogs"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>Počet kufrů · 50 Kč za kus<select id="bags"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
- <div class="wide quote" aria-live="polite"><strong id="total"></strong><div id="detail"></div><small>Vozidlo vybírá provozovatel podle dostupnosti. Odhad odešleme s objednávkou. Konečnou cenu najdete v potvrzení.</small></div>
+  <section class="booking-wrap" id="objednat"><div class="booking-intro"><p class="eyebrow"><span></span> RYCHLÁ REZERVACE</p><h2>Objednejte si jízdu</h2><p>Vyberte si termín a trasu. Cenu uvidíte po výběru obou adres. Dostupnost vozu vám potvrdíme po přijetí objednávky. Pokud jízdu nemůžeme zajistit za uvedenou cenu, objednávku zrušíme a celou zaplacenou částku vám vrátíme na účet.</p><div class="rates"><h3>Ceník</h3><div>1–4 osoby (osobní vůz) <b>30 Kč/km</b></div><div>5–8 osob (minibus) <b>36 Kč/km</b></div><div>Nástup a čekání <b>Zdarma</b></div><div>Pes <b>99 Kč</b></div><div>Kufr <b>50 Kč/ks</b></div><p>Cena vychází z počtu cestujících. Konkrétní vozidlo určuje provozovatel podle dostupnosti a počtu osob.</p><p>Platíte jen za trasu, kterou jedete. Návrat vozu je už v ceně.</p></div><p><strong>Platba pouze převodem</strong><br>Zaplatíte bankovním převodem na základě faktury nebo zálohové faktury. Pro snadnou platbu najdete na dokladu QR kód. Hotovost ani platební karty nepřijímáme.</p><p><strong>Zrušení jízdy</strong><br>Pokud jízdu zrušíte alespoň 1 hodinu před plánovaným odjezdem, vrátíme vám celou zaplacenou částku na účet. Při pozdějším zrušení nebo pokud se k odjezdu nedostavíte, činí storno poplatek 100 % ceny jízdy.</p><p><strong>Pro firmy</strong><br>Všechny jízdy fakturujeme souhrnně jednou měsíčně.</p><a href="tel:+420605116222">Máte dotaz? Zavolejte 605 116 222</a></div><form class="booking-form" id="booking-form" action="https://script.google.com/macros/s/AKfycbzUWfnyB1ht3PHtqVprDm0rKLyb9gxC1aIFQ_QV2k3lMncoGftc_Ls0Wtq_aphd2PKXOg/exec" method="POST"><input class="honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off"><label>Jméno a příjmení<input name="Jméno" required autocomplete="name" placeholder="Jan Novák"></label><label>Telefon<input name="Telefon" required type="tel" autocomplete="tel" placeholder="+420 777 000 000"></label><label>E-mail<input name="email" required type="email" autocomplete="email" placeholder="jan@email.cz"></label><div class="wide hint">Pro výpočet ceny vyberte obě místa z nabídky. Našeptávání využívá Photon (text adresy) a výpočet trasy OSRM (souřadnice). Bez výběru cenu upřesníme individuálně.</div><div class="wide address"><label>Odkud<input name="Odkud" required placeholder="Místo vyzvednutí"></label><div class="suggest" id="list0"></div></div><div class="wide address"><label>Kam<input name="Kam" required placeholder="Cílové místo"></label><div class="suggest" id="list1"></div></div><label>Datum<input name="Datum" required type="date"></label><label>Čas<input name="Čas" required type="time"></label><label>Počet osob<select name="Počet osob"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>Počet psů · 99 Kč za psa<select id="dogs"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>Počet kufrů · 50 Kč za kus<select id="bags"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+ <div class="wide quote" aria-live="polite"><strong id="total"></strong><div id="detail"></div><small>Vozidlo vybírá provozovatel podle dostupnosti. Vypočtenou cenu odešleme s objednávkou. Pokud jízdu za tuto cenu nezajistíme, vrátíme vám celou platbu.</small></div>
  <div class="wide hint">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener">Opravit mapu</a></div>
- <label class="wide">Poznámka<textarea name="Poznámka" rows="3" placeholder="Dětská sedačka, více zavazadel, číslo letu…"></textarea></label><label class="consent wide"><input type="checkbox" name="Souhlas se zpracováním osobních údajů" value="ANO" required><span>Souhlasím se zpracováním osobních údajů za účelem vyřízení objednávky a potvrzuji, že jsem se seznámil/a se <a href="https://docs.google.com/document/d/1Jdb0YpzjIGGWx3XUp6pt6xvga-RxMo_zxianE8-rR-A/edit?tab=t.0#heading=h.cfyzyocab2c8" target="_blank" rel="noreferrer">zásadami ochrany osobních údajů</a>. Technické zpracování rezervace zajišťují služby Google.</span></label><input type="hidden" name="request_id"><button class="button button-primary wide" type="submit">Odeslat objednávku <span>→</span></button><p class="wide" id="booking-status" role="status" aria-live="polite"></p></form><script>(()=>{
+ <label class="consent wide"><input type="checkbox" id="monthly"><span>Máme sjednanou měsíční fakturaci pro firmy.</span></label><label class="wide">Poznámka<textarea name="Poznámka" rows="3" placeholder="Dětská sedačka, více zavazadel, číslo letu…"></textarea></label><label class="consent wide"><input type="checkbox" name="Souhlas se zpracováním osobních údajů" value="ANO" required><span>Souhlasím se zpracováním osobních údajů za účelem vyřízení objednávky a potvrzuji, že jsem se seznámil/a se <a href="https://docs.google.com/document/d/1Jdb0YpzjIGGWx3XUp6pt6xvga-RxMo_zxianE8-rR-A/edit?tab=t.0#heading=h.cfyzyocab2c8" target="_blank" rel="noreferrer">zásadami ochrany osobních údajů</a>. Technické zpracování rezervace zajišťují služby Google.</span></label><input type="hidden" name="request_id"><button class="button button-primary wide" type="submit">Odeslat objednávku <span>→</span></button><p class="wide" id="booking-status" role="status" aria-live="polite"></p><section class="wide quote" hidden id="pay" tabindex="-1" style="overflow-wrap:anywhere"></section></form><script>(()=>{
 const f=document.querySelector('#booking-form'), el=id=>document.getElementById(id);
 const fields=['Odkud','Kam'].map(n=>f.elements[n]), points=[null,null], pax=f.elements['Počet osob'];
 let km=0,version=0,loading=false,last=0;
 const fmt=n=>n.toLocaleString('cs-CZ',{maximumFractionDigits:3});
+function amount(){return km?Math.round(km*(+pax.value>4?36:30)+99*+el('dogs').value+50*+el('bags').value):0}
+f.fareSnapshot=()=>({price:amount(),monthly:el('monthly').checked});
 function summary(){
  const bus=+pax.value>4, rate=bus?36:30,d=+el('dogs').value,b=+el('bags').value;
- const price=Math.round(km*rate+99*d+50*b);
- return [(km?'Orientační cena '+fmt(price)+' Kč':'Cena k individuálnímu potvrzení'),
+ const price=amount();
+ return [(km?'Cena za jízdu '+fmt(price)+' Kč':'Cena k individuálnímu potvrzení'),
  (bus?'5–8 osob':'1–4 osoby')+' · '+(km?fmt(km)+' km × ':'')+rate+' Kč/km',
  'Počet psů '+d+' ('+99*d+' Kč) · Kufry '+b+' ('+50*b+' Kč)'];
 }
@@ -92,7 +94,7 @@ fields.forEach((input,i)=>{
 f.addEventListener('submit',e=>{if(loading){e.preventDefault();e.stopImmediatePropagation();el('total').textContent='Počkejte na výpočet a odešlete znovu.'}},true);
 f.addEventListener('formdata',e=>{
  const d=e.formData;
- d.set('Poznámka',[summary().join(' | '),d.get('Poznámka')].filter(Boolean).join('\n'));
+ d.set('Poznámka',[summary().join(' | '),el('monthly').checked?'Firma – měsíční fakturace':'',d.get('Poznámka')].filter(Boolean).join('\n'));
 });
 f.addEventListener('reset',()=>{points.fill(null);clearRoute();setTimeout(render)});
 render();
@@ -107,9 +109,39 @@ render();
 <a class="sweetify-promo" href="https://sweetify.cz/" target="_blank" rel="noopener"><span class="sweetify-kicker">TIP OD NÁS</span><span class="sweetify-copy"><strong>Máte chuť na něco sladkého?</strong><small>Objevte sladkosti a nápoje z celého světa na Sweetify.cz</small></span><span class="sweetify-cta">Navštívit Sweetify.cz →</span></a>
 <footer><div class="brand"><span class="brand-mark">JU</span><span>Josef Uhlíř</span></div><p>© 2027 Josef Uhlíř • Osobní doprava až pro 8 osob</p><div class="footer-links"><a href="https://docs.google.com/document/d/1Jdb0YpzjIGGWx3XUp6pt6xvga-RxMo_zxianE8-rR-A/edit?tab=t.0#heading=h.cfyzyocab2c8" target="_blank" rel="noreferrer">Ochrana osobních údajů</a><a href="cookies.html">Informace o cookies</a><a href="#top">Nahoru ↑</a></div></footer><a class="mobile-call" href="tel:+420605116222">Zavolat • 605 116 222</a>
 <aside class="cookie-bar" id="cookie-bar" aria-label="Nastavení cookies"><div><strong>Cookies na tomto webu</strong><p>Web používá nezbytné technologie pro své správné fungování. Volitelné cookies použijeme pouze s vaším souhlasem. <a href="cookies.html">Více informací</a></p></div><div class="cookie-actions"><button id="cookies-essential" type="button">Pouze nezbytné</button><button id="cookies-accept" type="button">Souhlasím</button></div></aside>
-<script src="script.js"></script>
+<script src="script.js"></script><script src="qr.js"></script>
 <script>
 (() => {
+ function showPayment({price,monthly},number){
+   const iban='', box=document.getElementById('pay');
+   const ref=String(number??'').trim();
+   box.replaceChildren();box.hidden=false;
+   function add(tag,text){const node=document.createElement(tag);node.textContent=text;box.append(node);return node}
+   if(ref)add('strong','Objednávka č. '+ref);
+   if(price)add('strong','Cena za jízdu '+price.toLocaleString('cs-CZ')+' Kč');
+   if(monthly)add('p','Nyní nic neplaťte. Jízdu zahrneme do měsíční faktury.');
+   else if(!iban||!price||!ref||ref.length>50||!/^[a-zA-Z0-9._ /-]+$/.test(ref)){
+     add('p','Vyčkejte prosím na potvrzení s platebními údaji.');
+   }else{
+     const vs=/^\d{1,10}$/.test(ref)?ref:'';
+     const msg='JIZDA '+ref.toUpperCase();
+     const spd='SPD*1.0*ACC:'+iban+'*AM:'+price.toFixed(2)+'*CC:CZK'+(vs?'*X-VS:'+vs:'')+'*MSG:'+msg;
+     add('p','Účet (IBAN) '+iban);
+     if(vs)add('p','Variabilní symbol '+vs);
+     add('p','Zpráva pro příjemce '+msg);
+     try{
+       const qr=qrcode(0,'M');qr.addData(spd);qr.make();
+       const canvas=add('canvas','QR platba');
+       const n=qr.getModuleCount();canvas.width=canvas.height=(n+8)*10;
+       canvas.style='width:min(100%,290px);display:block;margin:16px auto';
+       const ctx=canvas.getContext('2d');ctx.fillStyle='white';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle='black';
+       for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(qr.isDark(y,x))ctx.fillRect((x+4)*10,(y+4)*10,10,10);
+       const a=add('a','Uložit QR kód pro bankovní aplikaci');a.href=canvas.toDataURL();a.download='qr-jizda.png';a.style.textDecoration='underline';
+     }catch{add('p','QR kód se nepodařilo zobrazit. Použijte údaje výše.')}
+     add('p','Před potvrzením v bance zkontrolujte částku a účet. Pokud jste již zaplatili, platbu neopakujte.');
+   }
+   box.focus();box.scrollIntoView({block:'center'});
+ }
  const form = document.getElementById('booking-form');
  const status = document.getElementById('booking-status');
  const button = form.querySelector('button[type="submit"]');
@@ -121,6 +153,8 @@ render();
    event.preventDefault();
    event.stopImmediatePropagation();
    if (pending || !form.reportValidity()) return;
+   const fare=form.fareSnapshot();
+   document.getElementById('pay').hidden=true;
    pending = true;
    button.disabled = true;
    status.textContent = 'Odesíláme objednávku…';
@@ -139,7 +173,8 @@ render();
      }
      form.reset();
      id.value = newId();
-     status.textContent = 'Děkujeme! Požadavek byl přijat. Číslo: ' + data.number + '. Po ověření dostupnosti vám v potvrzení objednávky pošleme cenu a platební údaje.';
+     status.textContent='Objednávku jsme přijali. Dostupnost vozu ještě potvrdíme.';
+     showPayment(fare,data.number);
    } catch (error) {
      status.textContent = 'Přijetí objednávky se nepodařilo ověřit. Zkuste odeslat znovu nebo zavolejte na 605 116 222. Údaje zůstaly vyplněné.';
    } finally {
